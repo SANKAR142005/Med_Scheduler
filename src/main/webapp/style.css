@@ -6,9 +6,9 @@
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* General Body Styling */
+/* General Body Styling with Green Gradient */
 body {
-    background: linear-gradient(to right, #eef2f3, #cfd9df);
+    background: linear-gradient(135deg, #d4fc79, #96e6a1);
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -23,33 +23,36 @@ body {
     max-width: 960px;
     padding: 40px 30px;
     border-radius: 16px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+    border: 1px solid rgba(0, 128, 0, 0.1);
 }
 
 /* Heading Styling */
 .heading {
     text-align: center;
-    font-size: 28px;
+    font-size: 30px;
     font-weight: bold;
-    color: #003366;
+    color: #2e7d32;
     margin-bottom: 30px;
+    letter-spacing: 1px;
 }
 
 /* Button Styling */
 .btn {
-    background-color: #007bff;
+    background-color: #4caf50;
     color: white;
     border: none;
     padding: 12px 24px;
     font-size: 16px;
     border-radius: 8px;
     cursor: pointer;
-    transition: background-color 0.3s ease;
+    transition: background-color 0.3s ease, transform 0.1s ease;
     margin: 10px;
 }
 
 .btn:hover {
-    background-color: #0056b3;
+    background-color: #388e3c;
+    transform: scale(1.03);
 }
 
 /* Form Styling */
@@ -62,7 +65,7 @@ form {
 label {
     font-size: 16px;
     font-weight: bold;
-    color: #333;
+    color: #2e7d32;
 }
 
 input[type="text"],
@@ -71,10 +74,18 @@ input[type="datetime-local"],
 textarea {
     padding: 10px;
     font-size: 15px;
-    border: 1px solid #ccc;
+    border: 1px solid #b2dfdb;
     border-radius: 6px;
     width: 100%;
     resize: vertical;
+    background-color: #f9fff9;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #4caf50;
+    outline: none;
+    box-shadow: 0 0 5px rgba(76, 175, 80, 0.4);
 }
 
 textarea {
@@ -90,7 +101,7 @@ table {
 }
 
 th {
-    background-color: #007bff;
+    background-color: #4caf50;
     color: white;
     padding: 12px;
     text-align: left;
@@ -104,7 +115,7 @@ td {
 }
 
 tr:nth-child(even) {
-    background-color: #f2f8ff;
+    background-color: #e8f5e9;
 }
 
 /* Centered Button Section */
@@ -114,10 +125,10 @@ tr:nth-child(even) {
     flex-wrap: wrap;
 }
 
-/* Footer if needed */
+/* Footer */
 .footer {
     margin-top: 40px;
     text-align: center;
     font-size: 14px;
-    color: #999;
+    color: #666;
 }
