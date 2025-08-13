@@ -1,4 +1,4 @@
-/* Reset some default browser styles */
+/* Reset default styles */
 * {
     margin: 0;
     padding: 0;
@@ -6,9 +6,9 @@
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* General Body Styling with Green Gradient */
+/* Soft Blue Background */
 body {
-    background: linear-gradient(135deg, #d4fc79, #96e6a1);
+    background: linear-gradient(135deg, #f0f9ff, #cfe9ff);
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -16,30 +16,29 @@ body {
     padding: 40px 20px;
 }
 
-/* Container for each page section */
+/* Container */
 .container {
     background-color: #ffffff;
     width: 100%;
     max-width: 960px;
     padding: 40px 30px;
     border-radius: 16px;
-    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
-    border: 1px solid rgba(0, 128, 0, 0.1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(173, 216, 230, 0.4);
 }
 
-/* Heading Styling */
+/* Heading */
 .heading {
     text-align: center;
-    font-size: 30px;
+    font-size: 28px;
     font-weight: bold;
-    color: #2e7d32;
+    color: #336699; /* Soft muted blue */
     margin-bottom: 30px;
-    letter-spacing: 1px;
 }
 
-/* Button Styling */
+/* Buttons */
 .btn {
-    background-color: #4caf50;
+    background-color: #6fb3f2; /* Soft blue */
     color: white;
     border: none;
     padding: 12px 24px;
@@ -51,11 +50,11 @@ body {
 }
 
 .btn:hover {
-    background-color: #388e3c;
+    background-color: #5a9bd8;
     transform: scale(1.03);
 }
 
-/* Form Styling */
+/* Forms */
 form {
     display: flex;
     flex-direction: column;
@@ -65,7 +64,7 @@ form {
 label {
     font-size: 16px;
     font-weight: bold;
-    color: #2e7d32;
+    color: #336699;
 }
 
 input[type="text"],
@@ -74,25 +73,25 @@ input[type="datetime-local"],
 textarea {
     padding: 10px;
     font-size: 15px;
-    border: 1px solid #b2dfdb;
+    border: 1px solid #b3d9f7;
     border-radius: 6px;
     width: 100%;
     resize: vertical;
-    background-color: #f9fff9;
+    background-color: #f8fcff;
 }
 
 input:focus,
 textarea:focus {
-    border-color: #4caf50;
+    border-color: #6fb3f2;
     outline: none;
-    box-shadow: 0 0 5px rgba(76, 175, 80, 0.4);
+    box-shadow: 0 0 5px rgba(111, 179, 242, 0.4);
 }
 
 textarea {
     height: 100px;
 }
 
-/* Appointment Table Styling */
+/* Tables */
 table {
     width: 100%;
     border-collapse: collapse;
@@ -101,7 +100,7 @@ table {
 }
 
 th {
-    background-color: #4caf50;
+    background-color: #6fb3f2;
     color: white;
     padding: 12px;
     text-align: left;
@@ -115,10 +114,10 @@ td {
 }
 
 tr:nth-child(even) {
-    background-color: #e8f5e9;
+    background-color: #eaf4fc;
 }
 
-/* Centered Button Section */
+/* Button group */
 .button-group {
     display: flex;
     justify-content: center;
