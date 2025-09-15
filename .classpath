@@ -9,6 +9,6 @@
 	<classpathentry kind="con" path="org.eclipse.jst.j2ee.internal.web.container"/>
 	<classpathentry kind="con" path="org.eclipse.jst.j2ee.internal.module.container"/>
 	<classpathentry exported="true" kind="lib" path="C:/Users/sanka/Downloads/javax.servlet-api-4.0.1.jar"/>
-	<classpathentry kind="lib" path="C:/Users/sanka/Downloads/mysql-connector-j-9.2.0/mysql-connector-j-9.2.0/mysql-connector-j-9.2.0.jar"/>
+	<classpathentry exported="true" kind="lib" path="C:/java/mysql-connector-j-9.4.0.jar"/>
 	<classpathentry kind="output" path="build/classes"/>
 </classpath>

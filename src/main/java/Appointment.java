@@ -1,23 +1,32 @@
-import java.io.*;
-import java.sql.*;
-import javax.servlet.*;
-import javax.servlet.http.*;
+import java.io.IOException;
+import java.io.PrintWriter;
+import java.sql.Connection;
+import java.sql.ResultSet;
+import java.sql.Statement;
+import javax.servlet.ServletException;
+import javax.servlet.annotation.WebServlet;
+import javax.servlet.http.HttpServlet;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
 
+@WebServlet("/Appointment")  // This makes your servlet accessible at /Appointment
 public class Appointment extends HttpServlet {
     private static final long serialVersionUID = 1L;
 
+    @Override
     protected void doGet(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException {
 
-        response.setContentType("text/html");
+        response.setContentType("text/html;charset=UTF-8");
         PrintWriter out = response.getWriter();
 
         out.println("<html><head><title>Appointments</title>");
         out.println("<style>");
-        out.println("table { border-collapse: collapse; width: 80%; margin: 20px auto; }");
+        out.println("body { font-family: Arial, sans-serif; background:#f9f9f9; }");
+        out.println("table { border-collapse: collapse; width: 80%; margin: 20px auto; box-shadow:0 2px 6px rgba(0,0,0,0.1);}"); 
         out.println("th, td { border: 1px solid #ccc; padding: 10px; text-align: center; }");
         out.println("th { background-color: #f2f2f2; }");
-        out.println("h2 { text-align: center; }");
+        out.println("h2 { text-align: center; margin-top: 30px; }");
         out.println("a { display: block; text-align: center; margin-top: 20px; text-decoration: none; color: blue; }");
         out.println("</style></head><body>");
         out.println("<h2>All Appointments</h2>");
@@ -48,11 +57,11 @@ public class Appointment extends HttpServlet {
             out.println("</table>");
 
         } catch (Exception e) {
-            out.println("<p style='color:red; text-align:center;'>Error fetching appointments: " + e.getMessage() + "</p>");
+            out.println("<p style='color:red; text-align:center;'>❌ Error fetching appointments: " + e.getMessage() + "</p>");
             e.printStackTrace();
         }
 
-        out.println("<a href='index.html'>Back to Home</a>");
+        out.println("<a href='index.html'>⬅ Back to Home</a>");
         out.println("</body></html>");
     }
 }
